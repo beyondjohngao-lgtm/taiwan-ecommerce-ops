@@ -1,0 +1,38 @@
+{
+ "key": "clip",
+ "source": "input/原片.mp4",
+ "width": 720,
+ "height": 1280,
+ "output": "out/原片_繁体_台湾正体_v1.mp4",
+ "detailShift": 0,
+ "style": {
+  "font": "PingFangTC-Regular",
+  "inkH": 28,
+  "fill": [255, 254, 250],
+  "strokeR": 0,
+  "shadow": {"dx": 0.8, "dy": 1.9, "blur": 2.2, "alpha": 0.52},
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "fakeBold": 0,
+  "mask": true,
+  "maskColor": [16, 16, 20],
+  "maskAlpha": 0.82,
+  "maskPad": [14, 8, 14, 8],
+  "maskRadius": 10
+ },
+ "segments": [
+  {
+   "id": "c1",
+   "sf": 48,
+   "ef": 138,
+   "lines": [
+    {
+     "role": "cn",
+     "text": "简体原文",
+     "zh": "繁體輸出",
+     "box": [218, 717, 502, 745]
+    }
+   ]
+  }
+ ]
+}
