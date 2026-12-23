@@ -1,0 +1,18 @@
+{
+ "font": "PingFangTC-Regular",
+ "inkH": 34,
+ "fill": [0, 0, 0],
+ "fillDilate": 0,
+ "strokeR": 1,
+ "strokeColor": [255, 255, 255],
+ "strokeAlpha": 0.9,
+ "shadow": null,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "fakeBold": 0,
+ "mask": true,
+ "maskColor": [250, 250, 250],
+ "maskAlpha": 1.0,
+ "maskPad": [14, 8, 14, 8],
+ "maskRadius": 10
+}

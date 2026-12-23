@@ -1,0 +1,16 @@
+{
+ "font": "PingFangTC-Regular",
+ "inkH": 28,
+ "fill": [255, 254, 250],
+ "fillDilate": 0,
+ "strokeR": 0,
+ "shadow": {"dx": 0.8, "dy": 1.9, "blur": 2.2, "alpha": 0.52},
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "fakeBold": 0,
+ "mask": true,
+ "maskColor": [16, 16, 20],
+ "maskAlpha": 0.82,
+ "maskPad": [14, 8, 14, 8],
+ "maskRadius": 10
+}

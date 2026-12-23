@@ -1,0 +1,19 @@
+{
+ "font": "PingFangTC-Medium",
+ "inkH": 34,
+ "widthDelta": -4,
+ "strokeR": 1,
+ "strokeColor": [20, 20, 20],
+ "strokeAlpha": 0.5,
+ "fillDilate": 0,
+ "fill": [255, 255, 255],
+ "shadow": {"dx": 1.2, "dy": 2.0, "blur": 2.0, "alpha": 0.85},
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "fakeBold": 0,
+ "eraseWhiteThr": 205,
+ "eraseDilR": 5,
+ "eraseChroma": 26,
+ "erasePad": [10, 10, 10, 12],
+ "eraseGuardFrac": 0.34
+}
